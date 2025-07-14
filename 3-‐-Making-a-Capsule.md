@@ -12,11 +12,11 @@ In your `capsule.json` file, four fields are required and must be specified, or 
 
 ### Optional Fields
 There are multiple optional fields you can specify for your capsule:
-* `titleScale` : The value to scale your title image by. This takes `Int`, NOT `Array<Int>`. Defaults to 1 if left unspecified.
+* `titleScale` : The value to scale your title image by. This takes `Float`, NOT `Array<Float>`. Defaults to 1 if left unspecified.
 
-* `graphicScale`: The value to scale your graphic image by. This takes `Int`, NOT `Array<Int>`. Defaults to 1 if left unspecified.
+* `graphicScale`: The value to scale your graphic image by. This takes `Float`, NOT `Array<Float>`. Defaults to 1 if left unspecified.
 
-* `backgroundScale`: The value to scale your background image by. This takes `Int`, NOT `Array<Int>`. Defaults to 1 if left unspecified.
+* `backgroundScale`: The value to scale your background image by. This takes `Float`, NOT `Array<Float>`. Defaults to 1 if left unspecified.
 
 * `anchorColor`: This value determines the color of the background of your capsule(not the background of the menu). Takes hex codes in `String` form, formatted with 0xFF, such as `0xFF000000` for the color black. Defaults to black if left unspecified.
 
