@@ -1,4 +1,4 @@
-We already covered adding your capsule to the registry, now let's give that Capsule some data to process! There are a total of 10 fields your capsule can have, but only four are required!
+We already covered adding your capsule to the registry, now let's give that Capsule some data to process! There are a total of 11 fields your capsule can have, but only four are required!
 
 ### Required fields
 In your `capsule.json` file, four fields are required and must be specified, or the capsule will be skipped over:
