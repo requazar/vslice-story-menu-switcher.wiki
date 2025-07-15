@@ -24,4 +24,4 @@ There are multiple optional fields you can specify for your capsule:
 
 * `requireID` : The ID of the requirement to lock the capsule behind. If you specified song earlier, put the song's ID here. Same for level. Defaults to unlocked if left unspecified.
 
-* `script` : The name of your Capsule's specific class, as a string(NOT the file path to the script), used if implementing custom behavior. This is covered more in depth in [Custom Behavior.](Custom-Behavior) Defaults to `SelectMenuCapsuleObject` , or a normal capsule with no custom behavior, if left unspecified.
+* `script` : The name of your Capsule's specific class, as a string(NOT the file path to the script), used if implementing custom behavior. This is covered more in depth in [Custom Behavior.](Custom-Behavior) Defaults to `SelectMenuCapsuleObject` , a normal capsule with no custom behavior, if left unspecified.
