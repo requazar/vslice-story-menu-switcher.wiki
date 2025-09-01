@@ -6,7 +6,7 @@ In your `capsule.json` file, four fields are required and must be specified, or 
 
 * `grahpic` : This field looks for the file path to your graphic, which is usually a static png of the main character of your mod, but doesn't have to be. It is relative to the `assets` folder (root directory of your mod) and does not take sparrow spritesheets, only static pngs.
 
-* `state`: This field takes in only `ScriptedMusicBeatState`, which you need to input as a string containing the name; this is the state your capsule will switch to when selected. There is no filepath needed, just the name of your state. Again, make sure your state extends `ScriptedMusicBeatState` and NOT `ScriptedMusicBeatSubState`, `FlxState`, or `FlxSubState`.
+* `state`: This field takes in only `FlxState`, which you need to input as a string containing the name; this is the state your capsule will switch to when selected. There is no filepath needed, just the name of your state. Again, make sure your state extends `FlxState`.
 
 * `background` : This field looks for the file path to your background. It is relative to the `assets` folder (root directory of your mod) and does not take sparrow spritesheets, only static pngs.
 
